@@ -1,0 +1,13 @@
+@charset "UTF-8";
+ul {
+    list-style-type: circle;
+}
+footer p {
+    text-align: center;
+}
+.pagebox header h1 {
+    color: #FFD639;
+}
+body {
+    background-color: #b73821;
+}
